@@ -1,0 +1,21 @@
+footer {
+    margin-bottom: 0;
+  background-color: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.menuFooter {
+  display: flex;
+  gap: 20px;
+}
+
+.iconFooter {
+  height: 40px;
+  width: 40px;
+  cursor: pointer;
+}

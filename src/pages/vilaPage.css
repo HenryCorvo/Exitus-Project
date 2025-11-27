@@ -1,0 +1,66 @@
+/* -------------------------------------- HERO E INTRO -------------------------------------- */
+body {
+    background-image: "url('/src/assets/img/vilaBackground.jpg')";
+    }
+
+.vila-carousel {
+  width: 65%;
+  margin: 40px auto;
+}
+
+.vila-carousel img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  
+  color: #333;
+}
+
+.swiper-pagination-bullet-active {
+  background: #007aff;
+}
+
+/* -------------------------------------- IMAGEM FINAL -------------------------------------- */
+
+.vila-hero {
+    width: 100%;
+    max-width: 1920px;
+    height: 150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.vila-hero h1 {
+    font-size: 70pt;
+    font-family: "Luxurie", sans-serif;
+    margin-right: 20px;
+    color: #045c74;
+}
+.vila-hero p, .vila-hero p {
+    font-size: 20pt;
+    font-family: "Luxurie", sans-serif;
+}
+.vila {
+    width: 100%;
+    max-width: 1920px;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* -------------------------------------- RESPONSIVO -------------------------------------- */
+@media (max-width: 920px) {
+    .vila-hero h1 {
+        font-size: 50pt;
+    }
+    .vila-hero p, .vila-hero p {
+        font-size: 16pt;
+    }
+}

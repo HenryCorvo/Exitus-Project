@@ -1,0 +1,38 @@
+.projeto-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  text-decoration: none;
+  gap: 2rem;
+  color: inherit;
+  width: 300px;
+  transition: 0.7s ease-in-out;
+}
+
+.projeto-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background-color: rgb(34, 45, 58); /* se quiser forçar igual pra todos */
+  padding: 0;
+ 
+  object-fit: contain;
+}
+
+.projeto-card h1 {
+  font-family: "Luxurie", sans-serif;
+  font-size: 2rem;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  transition: 0.4s ease-in-out;
+}
+
+.projeto-card:hover h1 {
+  color: rgb(121, 60, 27);
+}
+.projeto-card a {
+  font-family: "Luxurie", sans-serif;
+  text-decoration: none;
+  color: inherit;
+}

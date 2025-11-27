@@ -1,0 +1,34 @@
+.hero-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.50); /* ajuste a transparência aqui */
+  z-index: -1;
+}
+
+/* Vídeo ocupando o fundo todo */
+.bg-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* Conteúdo por cima */
+.conteudo {
+  font-family: 'Luxurie', sans-serif;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  padding-top: 10vh;
+
+}
+.conteudo h1 {
+
+  padding-bottom: 3rem;
+  font-size: 3rem;
+    font-family: 'Luxurie', sans-serif;
+}
